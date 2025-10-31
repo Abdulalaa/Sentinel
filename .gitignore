@@ -1,0 +1,7 @@
+# Hide API keys and configurations
+config.py
+
+# Ignore temp cache files 
+__pycache__/
+*.pyc 
+

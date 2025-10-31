@@ -1,0 +1,8 @@
+# This is an example configuration file. You will be able to use your own APIs and configs
+
+# Steps:
+   1. Rename this file to config.py
+   2. Get your own API keys and paste them accordingly.
+
+   GEMINI_API_KEY = "YOUR_GEMINI_KEY_HERE"
+   ABUSEIPDB_API_KEY = "YOUR_ABUSEIPDB_KEY_HERE"
